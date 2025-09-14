@@ -1,0 +1,1 @@
+[{"model": "api.oceandata", "pk": 1, "fields": {"region": "Bay of Bengal", "year": 2024, "species_count": 1247, "temperature": 28.2, "salinity": 35.4, "acidity": 8.05}}]
